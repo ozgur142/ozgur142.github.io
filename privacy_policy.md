@@ -1,71 +1,46 @@
-**Privacy Policy**
+# BreathFlow Privacy Policy
 
-This privacy policy applies to the BreathFlow app (hereby referred to as "Application") for mobile devices that was created by Ozgur (hereby referred to as "Service Provider") as an Ad Supported service. This service is intended for use "AS IS".
+Last updated December 30, 2026 · Originally effective May 11, 2025
 
-**Information Collection and Use**
+Ozgur Can Dogan (LutraVerda) provides BreathFlow, an ad-supported breathing exercise app. You can use BreathFlow without an account.
 
-The Application collects information when you download and use it. This information may include information such as
+## Your practice records
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+BreathFlow saves your routines, session dates and durations, optional mood check-ins, goals, reminder times and preferences on your device. These records let you follow your progress, unlock backgrounds and resume your preferred routine. The Android home screen widget can display today’s progress. The app also keeps local records to limit ad frequency and review requests.
 
-The Application does not gather precise information about the location of your mobile device.
+We do not send your breathing history or mood entries to Google for advertising. Reminders are scheduled on your device with your permission. You can turn them off in the app or in device settings.
 
-The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
+## Advertising and consent
 
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+On Android, BreathFlow uses Google AdMob for banner and interstitial ads and Google’s consent tools to manage privacy choices. We request non-personalized ads. Google may still collect and share information with advertising partners for ad delivery, measurement, analytics, security and fraud prevention. This can include
 
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
+- Your IP address, which can be used to estimate your approximate location. BreathFlow does not request GPS access.
+- App and ad interactions, such as launches, taps and video views.
+- Crash logs and performance diagnostics.
+- Device or account identifiers, including the advertising ID and app set ID.
 
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
+Google also processes your privacy choices. The Google Mobile Ads SDK encrypts the data it collects in transit. See [Google’s SDK data disclosures](https://developers.google.com/admob/android/privacy/play-data-disclosure) and [how Google uses information from apps](https://policies.google.com/technologies/partner-sites).
 
-**Third Party Access**
+Where available, open **Settings → Ad privacy options** in BreathFlow to review or change your choices. You can also manage your advertising ID in Android settings. Changing these settings may affect future ad requests.
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+## Google Play and external links
 
-Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
+Google Play handles optional ratings and reviews. External websites you choose to open have their own privacy policies.
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
+## Retention and deletion
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+Clear BreathFlow’s app storage or uninstall it to remove local records. This also removes your progress and saved routines from that installation. System backups may retain copies depending on your device settings. You can manage backups through your device or backup provider.
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+Removing the app does not delete information already processed by Google. See [Google’s privacy policy](https://policies.google.com/privacy) and [Google’s retention policy](https://policies.google.com/technologies/retention) for more information and available controls.
 
-**Opt-Out Rights**
+If you email us, we use your email address and message to respond. We keep this correspondence only as needed to handle the request or meet legal obligations.
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+## Children
 
-**Data Retention Policy**
+BreathFlow is not directed to children under 13. We do not knowingly solicit personal information from children under 13. If you believe a child has provided personal information to us, please contact us so we can investigate and address the concern.
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at ozgurcandogan@gmail.com and they will respond in a reasonable time.
+## Changes and contact
 
-**Children**
+We will update this page and its revision date when our practices change. You can also read the policy in BreathFlow under **Settings → Privacy policy**.
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
-
-The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. In the case the Service Provider discover that a child under 13 has provided personal information, the Service Provider will immediately delete this from their servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (ozgurcandogan@gmail.com) so that they will be able to take the necessary actions.
-
-**Security**
-
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
-
-**Changes**
-
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
-
-This privacy policy is effective as of 2025-05-11
-
-**Your Consent**
-
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
-
-**Contact Us**
-
-If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at ozgurcandogan@gmail.com.
+For privacy questions or deletion requests, contact Ozgur Can Dogan at [ozgurcandogan@gmail.com](mailto:ozgurcandogan@gmail.com).
